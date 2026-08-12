@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Asterism Quick Save",
+  "version": "1.0",
+  "description": "今見ているタブをワンクリックでAsterismに保存する",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "https://asterism.dougu.dev/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
